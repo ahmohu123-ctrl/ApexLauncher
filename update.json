@@ -1,7 +1,7 @@
 {
-  "version": "0.30",
-  "url": "https://github.com/ahmohu123-ctrl/ApexLauncher/releases/download/v0.30/ApexLauncher-Setup.exe",
-  "sha256": "7676875e75ba854da016b0d3a085694582f709ed05663bdc606d803383a03f69",
-  "size": 2359808,
-  "notes": "0.30: settings screen with working controls (memory 1/2/4/6/8 GB, language, automatic update download, open game folder, check now), the footer update link now opens the in-app download window, and 1 GB is the default memory."
+  "version": "0.31",
+  "url": "https://github.com/ahmohu123-ctrl/ApexLauncher/releases/download/v0.31/ApexLauncher-Setup.exe",
+  "sha256": "1278dfe27aacdfd5ddae3666e2a42167991ac1abbbe3bed2737aaed62016cfc7",
+  "size": 2134016,
+  "notes": "0.31: import mods from another launcher. The library has an Import mods button that finds the mods folders other clients left on the computer (Minecraft/TLauncher, Lunar, Badlion, Prism, MultiMC, CurseForge and any other mods folder), shows how many jars each one holds, and copies them in. Duplicates are skipped by file name or by hash, nothing in the other client is moved or changed, and a mod that looks wrong for the chosen version or loader gets a warning next to it."
 }
