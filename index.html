@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Apex Launcher — لانشر ماين كرافت مفتوح المصدر</title>
+<meta name="description" content="Apex Launcher: لانشر ماين كرافت ويندوز مفتوح المصدر — مكتبة مودات من مودرينث، 5 لودرات، بروفايلات، وضع تركيز، وتحديث ذاتي. الكود على GitHub برخصة MIT.">
+<meta name="theme-color" content="#0f130f">
+<meta property="og:title" content="Apex Launcher — Minecraft launcher, open source">
+<meta property="og:description" content="Mod library from Modrinth, five loaders, profiles, focus mode, self-update. MIT, source on GitHub.">
+<meta property="og:type" content="website">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body id="top">
+
+<header class="nav">
+  <a class="brand" href="#top" aria-label="Apex Launcher">
+    <span class="brand-mark" aria-hidden="true">
+      <svg viewBox="0 0 32 32" width="30" height="30" role="img" aria-hidden="true">
+        <rect x="1" y="1" width="30" height="30" rx="4" fill="#5d9b3a"/>
+        <path d="M16 6 L24 26 H19.4 L18 22 H14 L12.6 26 H8 Z M15 17.6 H17 L16 13.2 Z" fill="#0f130f"/>
+      </svg>
+    </span>
+    <span class="brand-text">APEX <span class="brand-sub">LAUNCHER</span></span>
+  </a>
+  <nav class="nav-links" aria-label="sections">
+    <a href="#features" data-i18n="nav.features">المزايا</a>
+    <a href="#shots" data-i18n="nav.shots">صور البرنامج</a>
+    <a href="#warning" data-i18n="nav.warning">تحذير ويندوز</a>
+    <a href="#source" data-i18n="nav.source">الكود</a>
+    <a href="https://github.com/ahmohu123-ctrl/ApexLauncher" rel="noopener">GitHub</a>
+  </nav>
+  <button id="langBtn" class="lang-btn" type="button" aria-label="Switch language">EN</button>
+</header>
+
+<main>
+
+  <section class="hero">
+    <div class="hero-text">
+      <p class="kicker" data-i18n="hero.kicker">لانشر ماين كرافت مفتوح المصدر</p>
+      <h1>Apex<span class="h1-accent">Launcher</span></h1>
+      <p class="lede" data-i18n="hero.lede">لانشر ويندوز خفيف بينزّل أي نسخة ماين كرافت ويشغّلها، ومعه مكتبة مودات من مودرينث، بروفايلات، ووضع تركيز. مفتوح المصدر بالكامل، والكود على GitHub للفحص.</p>
+
+      <div class="cta">
+        <a class="btn btn-primary" id="downloadBtn" href="https://github.com/ahmohu123-ctrl/ApexLauncher/releases/latest" rel="noopener">
+          <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="square"><path d="M12 3v12"/><path d="M6 11l6 6 6-6"/><path d="M4 20h16"/></svg>
+          <span data-i18n="hero.download">نزّل للويندوز</span>
+          <span class="ver">v0.26</span>
+        </a>
+        <a class="btn btn-ghost" href="https://github.com/ahmohu123-ctrl/ApexLauncher" rel="noopener">
+          <svg viewBox="0 0 16 16" width="18" height="18" aria-hidden="true" fill="currentColor"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg>
+          <span data-i18n="hero.source">الكود على GitHub</span>
+        </a>
+      </div>
+
+      <ul class="facts">
+        <li data-i18n="fact.win">ويندوز 10 و 11</li>
+        <li data-i18n="fact.free">مجاني</li>
+        <li>MIT</li>
+        <li data-i18n="fact.size">حوالي 2 ميجا</li>
+      </ul>
+
+      <p class="note" data-i18n="hero.note">الملف مش موقّع رقميًا، فـ Windows ممكن يحذّر منه أول مرة. السبب مش فيروس — الشرح كامل تحت.</p>
+    </div>
+
+    <div class="hero-3d">
+      <div class="cube-frame">
+        <canvas id="cube" aria-label="Minecraft-style 3D block"></canvas>
+        <div id="cubeFallback" class="cube-fallback" hidden></div>
+      </div>
+      <p class="hint" data-i18n="hero.hint">اسحب المكعب بالماوس أو بصّبعك</p>
+    </div>
+  </section>
+
+  <section id="features" class="section">
+    <h2 data-i18n="features.title">بيعمل إيه</h2>
+    <p class="sub" data-i18n="features.sub">كل حاجة محتاجها عشان تلعب بمودات، من غير ما تفتح عشر صفحات.</p>
+    <div class="grid">
+      <article class="card">
+        <span class="ico" aria-hidden="true">▣</span>
+        <h3 data-i18n="f1.t">أي نسخة ماين كرافت</h3>
+        <p data-i18n="f1.d">بينزّل النسخة من سيرفرات ماين كرافت الرسمية ويشغّلها — من غير كراك ولا نسخة معدّلة.</p>
+      </article>
+      <article class="card">
+        <span class="ico" aria-hidden="true">☰</span>
+        <h3 data-i18n="f2.t">مكتبة مودات من مودرينث</h3>
+        <p data-i18n="f2.d">مودات وشيدرز ومود باكات وريسورس باكات، مفلترة على نسخة البروفايل واللودر قبل ما تظهر — فمفيش مود مش متوافق في القايمة.</p>
+      </article>
+      <article class="card">
+        <span class="ico" aria-hidden="true">⌥</span>
+        <h3 data-i18n="f3.t">5 لودرات</h3>
+        <p data-i18n="f3.d">فانيلا، فابريك، فورج، نيو فورج، كويلت — تختار النسخة واللودر والرام في بروفايل واحد.</p>
+      </article>
+      <article class="card">
+        <span class="ico" aria-hidden="true">⚡</span>
+        <h3 data-i18n="f4.t">مودات أداء تلقائية</h3>
+        <p data-i18n="f4.d">على فابريك بينزّل Sodium وLithium وFerriteCore وKrypton لوحده، عشان الفريمات تبقى أحسن من غير وجع دماغ.</p>
+      </article>
+      <article class="card">
+        <span class="ico" aria-hidden="true">◐</span>
+        <h3 data-i18n="f5.t">وضع تركيز</h3>
+        <p data-i18n="f5.d">بيقفل البرامج التقيلة اللي تختارها قبل اللعب، ويرجّعها تاني بعد ما تقفل اللعبة.</p>
+      </article>
+      <article class="card">
+        <span class="ico" aria-hidden="true">◈</span>
+        <h3 data-i18n="f6.t">بروفايلات</h3>
+        <p data-i18n="f6.d">كل بروفايل بنسخته ولودره ورامه. ولو مفيش بروفايل وقت التنزيل، بيعمل واحد لوحده ويكمّل.</p>
+      </article>
+      <article class="card">
+        <span class="ico" aria-hidden="true">↻</span>
+        <h3 data-i18n="f7.t">تحديث ذاتي</h3>
+        <p data-i18n="f7.d">بيشوف مانيfest التحديث، بينزّل النسخة الجديدة ويسطّبها لوحده، وبروفايلاتك وموداتك وعوالمك زي ما هي.</p>
+      </article>
+      <article class="card">
+        <span class="ico" aria-hidden="true">ع</span>
+        <h3 data-i18n="f8.t">عربي وإنجليزي</h3>
+        <p data-i18n="f8.d">الواجهة كلها عربي RTL بحروف متوصّلة صح، أو إنجليزي — من زرار واحد. ودخول مايكروسوفت بـ device code، يعني الباسورد مش بيعدّي من البرنامج.</p>
+      </article>
+    </div>
+  </section>
+
+  <section id="shots" class="section">
+    <h2 data-i18n="shots.title">شكل البرنامج</h2>
+    <p class="sub" data-i18n="shots.sub">صور من النسخة نفسها، مش موك أب.</p>
+    <div class="gallery">
+      <figure>
+        <img src="home-ar.png" alt="Apex Launcher main screen in Arabic" width="1366" height="768" loading="lazy">
+        <figcaption data-i18n="s1">الشاشة الرئيسية بالعربي: اختار النسخة واللودر والرام واضغط تشغيل.</figcaption>
+      </figure>
+      <figure>
+        <img src="library-ar.png" alt="Mod library screen" width="1366" height="768" loading="lazy">
+        <figcaption data-i18n="s2">مكتبة المودات: بحث، فلاتر، وأرقام تحميل حقيقية من مودرينث.</figcaption>
+      </figure>
+      <figure>
+        <img src="versions-ar.png" alt="Minecraft versions list" width="1366" height="768" loading="lazy">
+        <figcaption data-i18n="s3">قايمة النسخ: release وsnapshot، كل واحدة بتاريخها.</figcaption>
+      </figure>
+      <figure>
+        <img src="fabric-versions-ar.png" alt="Fabric versions list" width="1366" height="768" loading="lazy">
+        <figcaption data-i18n="s4">نسخ فابريك لكل إصدار، تنزيل وتشغيل من نفس المكان.</figcaption>
+      </figure>
+      <figure>
+        <img src="home-en.png" alt="Apex Launcher main screen in English" width="1366" height="768" loading="lazy">
+        <figcaption data-i18n="s5">ونفس الشاشة بالإنجليزي.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="warning" class="section warn">
+    <h2 data-i18n="warn.title">ليه ويندوز بيحذّر؟</h2>
+    <div class="warn-body">
+      <p data-i18n="warn.lead">الملف مش موقّع رقميًا (code signing). شهادة التوقيع بتتكلّف فلوس كل سنة، ولحد ما تتصرف، Windows SmartScreen والمتصفح بيحذّروا من أي exe جديد مش موقّع. التحذير معناه «إحنا مش عارفين مين عمل الملف»، مش «الملف فيه فيروس».</p>
+      <p class="strong" data-i18n="warn.rule">متشغّلش أي ملف إنت مش متأكد منه — ولا ده. اتأكد الأول:</p>
+      <ol class="steps">
+        <li data-i18n="warn.s1">قارن البصمة: SHA-256 للنسخة 0.26 هو <code>3ae0f35289072037177144634c5fe03ee75b82b099d1f189db4d78467d6939ef</code></li>
+        <li data-i18n="warn.s2">في PowerShell اكتب: <code>Get-FileHash .\ApexLauncher-Setup.exe -Algorithm SHA256</code></li>
+        <li data-i18n="warn.s3">لو البصمة مطابقة، الملف هو اللي خرج من هنا بالظبط. لو مش مطابقة، متشغّلوش.</li>
+        <li data-i18n="warn.s4">تقدر كمان ترفعه على VirusTotal وتشوف نتيجة كل محركات الحماية بنفسك.</li>
+        <li data-i18n="warn.s5">والأهم: الكود كله مفتوح — تقدر تقراه سطر بسطر، أو تبني النسخة بنفسك من المصدر.</li>
+      </ol>
+      <p class="small" data-i18n="warn.limits">بصراحة: البيلد مش موقّع، فالتحذير هيفضل يظهر لحد ما يتعمل شهادة. واللانشر اتطوّر واتجرّب على لينكس؛ مثبّت ويندوز والاختصارات وتحميل الجافا متأكّدين من الكود ومن هيدر الـ PE، واللي بيشغّله على ويندوز هو اللي بيجرّبهم.</p>
+    </div>
+  </section>
+
+  <section id="source" class="section src">
+    <h2 data-i18n="src.title">مفتوح المصدر</h2>
+    <p class="sub" data-i18n="src.sub">مش لازم تثق في exe — الكود كله تحت إيدك.</p>
+    <div class="src-grid">
+      <div class="src-card">
+        <h3 data-i18n="src.repo.t">الريبو</h3>
+        <p data-i18n="src.repo.d">الكود كامل على GitHub، وكل نسخة ليها سورسها.</p>
+        <a class="link" href="https://github.com/ahmohu123-ctrl/ApexLauncher" rel="noopener">github.com/ahmohu123-ctrl/ApexLauncher</a>
+      </div>
+      <div class="src-card">
+        <h3 data-i18n="src.lic.t">الرخصة MIT</h3>
+        <p data-i18n="src.lic.d">تقرا، تعدّل، تبني، وتوزّع — بشرط تحتفظ بنص الرخصة.</p>
+        <a class="link" href="https://github.com/ahmohu123-ctrl/ApexLauncher/blob/main/LICENSE" rel="noopener">LICENSE</a>
+      </div>
+      <div class="src-card">
+        <h3 data-i18n="src.zip.t">سورس النسخة 0.26</h3>
+        <p data-i18n="src.zip.d">زِيب جاهز تنزّله وتفحصه أو تبني منه.</p>
+        <a class="link" href="https://github.com/ahmohu123-ctrl/ApexLauncher/releases/download/v0.26/apex-launcher-src-0.26.zip" rel="noopener">apex-launcher-src-0.26.zip</a>
+      </div>
+      <div class="src-card">
+        <h3 data-i18n="src.tree.t">جوه الريبو</h3>
+        <ul class="tree">
+          <li><code>src/apex/</code> <span data-i18n="src.tree.1">اللانشر — جافا 17 و Swing</span></li>
+          <li><code>installer/</code> <span data-i18n="src.tree.2">مثبّت ويندوز — C و Win32</span></li>
+          <li><code>native/</code> <span data-i18n="src.tree.3">ApexHelper: قايمة البرامج والأولوية</span></li>
+          <li><code>tools/</code> <span data-i18n="src.tree.4">سكربتات الأيقونة والبناء</span></li>
+        </ul>
+      </div>
+    </div>
+    <p class="small" data-i18n="src.note">ملحوظة: اللانشر مش تابع لـ Mojang ولا Microsoft، ومش بيوزّع أي ملفات من اللعبة — بينزّلها من سيرفرات ماين كرافت الرسمية على جهازك.</p>
+  </section>
+
+  <section class="cta-bottom">
+    <h2 data-i18n="end.title">جاهز تجرّبه؟</h2>
+    <p data-i18n="end.sub">نزّل النسخة، قارن البصمة، وشغّل.</p>
+    <a class="btn btn-primary" href="https://github.com/ahmohu123-ctrl/ApexLauncher/releases/latest" rel="noopener">
+      <span data-i18n="end.btn">نزّل Apex Launcher</span>
+      <span class="ver">v0.26</span>
+    </a>
+  </section>
+
+</main>
+
+<footer class="foot">
+  <div class="foot-inner">
+    <span class="brand-text small-brand">APEX <span class="brand-sub">LAUNCHER</span></span>
+    <p data-i18n="foot.note">مشروع شخصي مفتوح المصدر برخصة MIT. مش تابع لـ Mojang ولا Microsoft.</p>
+    <div class="foot-links">
+      <a href="https://github.com/ahmohu123-ctrl/ApexLauncher" rel="noopener">GitHub</a>
+      <a href="https://github.com/ahmohu123-ctrl/ApexLauncher/releases" rel="noopener" data-i18n="foot.releases">النسخ</a>
+      <a href="https://github.com/ahmohu123-ctrl/ApexLauncher/blob/main/LICENSE" rel="noopener">MIT</a>
+    </div>
+  </div>
+</footer>
+
+<dialog id="lightbox" class="lightbox" aria-label="screenshot">
+  <img id="lightboxImg" alt="">
+</dialog>
+
+<script type="module" src="app.js"></script>
+</body>
+</html>
