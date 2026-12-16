@@ -1,4 +1,4 @@
-# ApexLauncher — an open-source Minecraft launcher for Windows
+# ApexLauncher, an open-source Minecraft launcher for Windows
 
 لانشر ماين كرافت شخصي: مكتبة مودات، بروفايلات، وضع تركيز، وتشغيل بحساب أوفلاين أو بحساب مايكروسوفت.
 A personal Minecraft launcher: mod library, profiles, focus mode, offline accounts and Microsoft sign-in.
@@ -16,14 +16,14 @@ A personal Minecraft launcher: mod library, profiles, focus mode, offline accoun
 - دخول مايكروسوفت بطريقة device code (مفيش باسورد بيعدي من البرنامج).
 
 ### التسطيب
-1. نزّل `ApexLauncher-Setup-0.21.exe` وشغّله. بيتسطّب في `%LOCALAPPDATA%\ApexLauncher` (من غير صلاحيات أدمن).
+1. نزّل `ApexLauncher-Setup.exe` وشغّله. بيتسطّب في `%LOCALAPPDATA%\ApexLauncher` (من غير صلاحيات أدمن).
 2. بيعمل اختصار على الديسكتوب وفي قائمة ابدأ.
 3. محتاج اتصال إنترنت أول مرة عشان ينزّل جافا 21 والنسخة.
 
 ### التحذير اللي بيظهر معناه إيه
 الملف **مش موقّع رقمياً** (شهادة التوقيع بتتكلف فلوس سنوياً)، فـ Windows SmartScreen والمتصفح بيحذّروا من أي exe جديد مش موقّع. التحذير معناه «مش عارفين مين عمل الملف»، مش إن فيه فيروس.
 - بصمة SHA-256 لكل نسخة تحت. تأكد منها قبل التشغيل: في PowerShell اكتب
-  `Get-FileHash .\ApexLauncher-Setup-0.21.exe -Algorithm SHA256`
+  `Get-FileHash .\ApexLauncher-Setup.exe -Algorithm SHA256`
 - لو البصمة مطابقة، الملف هو اللي خرج من هنا بالظبط.
 - تقدر كمان ترفعه على virustotal.com وتشوف نتيجة كل محركات الحماية.
 
@@ -34,6 +34,7 @@ A personal Minecraft launcher: mod library, profiles, focus mode, offline accoun
 ### بصمات النسخ (SHA-256)
 | النسخة | SHA-256 |
 | --- | --- |
+| 0.34 | `0d86906d8fed9e8145c75c070cc8e2c76808a1129535006ca992e274309fa006` |
 | 0.21 | `5a86b4b2aef06dbc05ad8491fa190504224b2efbba5474803508a922151c3da0` |
 | 0.20 | `4c4658ebac96ea08a090bab70ef18007eec027072b38228ee9202411fcd68efe` |
 | 0.19 | `a83322d95145d71b2aec4426fd04a24b99fc6e643e725e7b014960a468622059` |
@@ -51,14 +52,14 @@ A personal Minecraft launcher: mod library, profiles, focus mode, offline accoun
 - Microsoft sign-in through the device-code flow (no password ever passes through the app).
 
 ### Install
-1. Run `ApexLauncher-Setup-0.21.exe`. It installs per-user into `%LOCALAPPDATA%\ApexLauncher`, no admin rights.
+1. Run `ApexLauncher-Setup.exe`. It installs per-user into `%LOCALAPPDATA%\ApexLauncher`, no admin rights.
 2. It creates a desktop shortcut and a Start-menu entry.
 3. First run needs internet: it fetches Java 21 and the game version.
 
 ### What the security warning means
 The binary is **not code-signed** (a signing certificate costs money every year), so Windows SmartScreen and browsers warn about any new unsigned exe. The warning means "we don't know who built this", not "this contains a virus".
 - Every release has a SHA-256 below. Check it before running:
-  `Get-FileHash .\ApexLauncher-Setup-0.21.exe -Algorithm SHA256`
+  `Get-FileHash .\ApexLauncher-Setup.exe -Algorithm SHA256`
 - If the hash matches, the file is byte-for-byte the one built here.
 - You can also upload it to virustotal.com and read the engine results yourself.
 
@@ -69,6 +70,7 @@ The binary is **not code-signed** (a signing certificate costs money every year)
 ### Release hashes (SHA-256)
 | Version | SHA-256 |
 | --- | --- |
+| 0.34 | `0d86906d8fed9e8145c75c070cc8e2c76808a1129535006ca992e274309fa006` |
 | 0.21 | `5a86b4b2aef06dbc05ad8491fa190504224b2efbba5474803508a922151c3da0` |
 | 0.20 | `4c4658ebac96ea08a090bab70ef18007eec027072b38228ee9202411fcd68efe` |
 | 0.19 | `a83322d95145d71b2aec4426fd04a24b99fc6e643e725e7b014960a468622059` |
