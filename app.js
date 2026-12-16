@@ -3,14 +3,14 @@ import * as THREE from './three.module.min.js';
 /* ================= i18n ================= */
 const I18N = {
   ar: {
-    title: 'Apex Launcher — لانشر ماين كرافت مفتوح المصدر',
-    desc: 'Apex Launcher: لانشر ماين كرافت ويندوز مفتوح المصدر — مكتبة مودات من مودرينث، 5 لودرات، بروفايلات، وضع تركيز، وتحديث ذاتي. الكود على GitHub برخصة MIT.',
+    title: 'ApexLauncher — Apex Launcher: Minecraft launcher for Windows',
+    desc: 'ApexLauncher (Apex Launcher) — لانشر ماين كرافت مفتوح المصدر للويندوز: أي نسخة Minecraft، مكتبة مودات من مودرينث، 5 لودرات، بروفايلات، وضع تركيز، وتحديث ذاتي. MIT.',
     'nav.features': 'المزايا',
     'nav.shots': 'صور البرنامج',
     'nav.warning': 'تحذير ويندوز',
     'nav.source': 'الكود',
     'hero.kicker': 'لانشر ماين كرافت مفتوح المصدر',
-    'hero.lede': 'لانشر ويندوز خفيف بينزّل أي نسخة ماين كرافت ويشغّلها، ومعه مكتبة مودات من مودرينث، بروفايلات، ووضع تركيز. مفتوح المصدر بالكامل، والكود على GitHub للفحص.',
+    'hero.lede': 'ApexLauncher (Apex Launcher) لانشر ويندوز خفيف بينزّل أي نسخة ماين كرافت ويشغّلها، ومعه مكتبة مودات من مودرينث، بروفايلات، ووضع تركيز. مفتوح المصدر بالكامل، والكود على GitHub للفحص.',
     'hero.download': 'نزّل للويندوز',
     'hero.source': 'الكود على GitHub',
     'hero.note': 'الملف مش موقّع رقميًا، فـ Windows ممكن يحذّر منه أول مرة. تحت إزاي تتأكد بنفسك إن اللي نزّلته هو نفسه اللي اتنشر.',
@@ -76,14 +76,14 @@ const I18N = {
     'foot.releases': 'النسخ'
   },
   en: {
-    title: 'Apex Launcher — an open-source Minecraft launcher',
-    desc: 'Apex Launcher: an open-source Windows Minecraft launcher — Modrinth mod library, five loaders, profiles, focus mode and self-update. MIT, source on GitHub.',
+    title: 'ApexLauncher — Apex Launcher: Minecraft launcher for Windows',
+    desc: 'ApexLauncher (Apex Launcher) is a free, open-source Minecraft launcher for Windows: any Minecraft version, a Modrinth mod library, five loaders, profiles, focus mode and self-update. MIT, source on GitHub.',
     'nav.features': 'Features',
     'nav.shots': 'Screenshots',
     'nav.warning': 'Windows warning',
     'nav.source': 'Source',
     'hero.kicker': 'Open-source Minecraft launcher',
-    'hero.lede': 'A light Windows launcher that downloads and runs any Minecraft version, with a mod library from Modrinth, profiles and focus mode. Fully open source — the code is on GitHub for anyone to read.',
+    'hero.lede': 'ApexLauncher (Apex Launcher) is a light Windows launcher that downloads and runs any Minecraft version, with a mod library from Modrinth, profiles and focus mode. Fully open source — the code is on GitHub for anyone to read.',
     'hero.download': 'Download for Windows',
     'hero.source': 'Source on GitHub',
     'hero.note': 'The file is not code-signed, so Windows may warn you the first time. Below is how to check for yourself that the file you downloaded is the one that was published.',

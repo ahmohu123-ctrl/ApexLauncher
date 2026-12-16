@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ahmohu123-ctrl.github.io/ApexLauncher/sitemap.xml
