@@ -1,4 +1,4 @@
-# Apex Launcher
+# ApexLauncher — an open-source Minecraft launcher for Windows
 
 لانشر ماين كرافت شخصي: مكتبة مودات، بروفايلات، وضع تركيز، وتشغيل بحساب أوفلاين أو بحساب مايكروسوفت.
 A personal Minecraft launcher: mod library, profiles, focus mode, offline accounts and Microsoft sign-in.
