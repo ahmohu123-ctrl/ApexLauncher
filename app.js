@@ -13,7 +13,7 @@ const I18N = {
     'hero.lede': 'لانشر ويندوز خفيف بينزّل أي نسخة ماين كرافت ويشغّلها، ومعه مكتبة مودات من مودرينث، بروفايلات، ووضع تركيز. مفتوح المصدر بالكامل، والكود على GitHub للفحص.',
     'hero.download': 'نزّل للويندوز',
     'hero.source': 'الكود على GitHub',
-    'hero.note': 'الملف مش موقّع رقميًا، فـ Windows ممكن يحذّر منه أول مرة. السبب مش فيروس — الشرح كامل تحت.',
+    'hero.note': 'الملف مش موقّع رقميًا، فـ Windows ممكن يحذّر منه أول مرة. تحت إزاي تتأكد بنفسك إن اللي نزّلته هو نفسه اللي اتنشر.',
     'hero.hint': 'اسحب المكعب بالماوس أو بصّبعك',
     'fact.win': 'ويندوز 10 و 11',
     'fact.free': 'مجاني',
@@ -44,21 +44,24 @@ const I18N = {
     's4': 'نسخ فابريك لكل إصدار، تنزيل وتشغيل من نفس المكان.',
     's5': 'ونفس الشاشة بالإنجليزي.',
     'warn.title': 'ليه ويندوز بيحذّر؟',
-    'warn.lead': 'الملف مش موقّع رقميًا (code signing). شهادة التوقيع بتتكلّف فلوس كل سنة، ولحد ما تتصرف، Windows SmartScreen والمتصفح بيحذّروا من أي exe جديد مش موقّع. التحذير معناه «إحنا مش عارفين مين عمل الملف»، مش «الملف فيه فيروس».',
+    'warn.lead': 'الملف مش موقّع رقميًا (code signing). شهادة التوقيع بتتكلّف فلوس كل سنة، ولحد ما تتصرف، Windows SmartScreen والمتصفح بيحذّروا من أي exe جديد مش موقّع. التحذير معناه «إحنا مش عارفين مين عمل الملف» — وهو مش دليل إن الملف سليم، ولا دليل إنه خطر.',
     'warn.rule': 'متشغّلش أي ملف إنت مش متأكد منه — ولا ده. اتأكد الأول:',
-    'warn.s1': 'قارن البصمة: SHA-256 للنسخة 0.26 هو <code>3ae0f35289072037177144634c5fe03ee75b82b099d1f189db4d78467d6939ef</code>',
+    'warn.s1': 'قارن البصمة: SHA-256 للنسخة {v} هو <code>{hash}</code>',
     'warn.s2': 'في PowerShell اكتب: <code>Get-FileHash .\\ApexLauncher-Setup.exe -Algorithm SHA256</code>',
-    'warn.s3': 'لو البصمة مطابقة، الملف هو اللي خرج من هنا بالظبط. لو مش مطابقة، متشغّلوش.',
+    'warn.s3': 'لو البصمة مطابقة، يبقى الملف اللي معاك هو نفسه اللي اتنشر على GitHub. لو مش مطابقة، متشغّلوش.',
     'warn.s4': 'تقدر كمان ترفعه على VirusTotal وتشوف نتيجة كل محركات الحماية بنفسك.',
     'warn.s5': 'والأهم: الكود كله مفتوح — تقدر تقراه سطر بسطر، أو تبني النسخة بنفسك من المصدر.',
-    'warn.limits': 'بصراحة: البيلد مش موقّع، فالتحذير هيفضل يظهر لحد ما يتعمل شهادة. واللانشر اتطوّر واتجرّب على لينكس؛ مثبّت ويندوز والاختصارات وتحميل الجافا متأكّدين من الكود ومن هيدر الـ PE، واللي بيشغّله على ويندوز هو اللي بيجرّبهم.',
+    'warn.limits': 'اللي إحنا متأكدين منه: البيلد مش موقّع رقميًا، والهاش بيثبت إن الملف اللي معاك هو نفسه اللي اتنشر، والكود المصدري كله متاح للفحص. اللي لسه مش مؤكد: التشغيل الفعلي على ويندوز — اللانشر اتطوّر واتجرّب على لينكس، ومثبّت ويندوز والاختصارات وتحميل الجافا متأكدين منهم من الكود ومن هيدر الـ PE، والتشغيل الحقيقي على ويندوز لسه محتاج تجربة من حد عنده ويندوز.',
+    'manifest.fail': 'أرقام النسخة مش متاحة دلوقتي — مش قادرين نقرا ملف التحديث من GitHub. افتح github.com/ahmohu123-ctrl/ApexLauncher/releases واقرا الهاش الرسمي بنفسك قبل ما تشغّل أي ملف.',
+    'manifest.ziplink': 'صفحة الإصدارات',
+    'preview.note': 'دي نسخة معاينة للتجربة. الموقع الرسمي على GitHub Pages: <a href="https://ahmohu123-ctrl.github.io/ApexLauncher/" style="color:#d9ffcc">ahmohu123-ctrl.github.io/ApexLauncher</a>',
     'src.title': 'مفتوح المصدر',
     'src.sub': 'مش لازم تثق في exe — الكود كله تحت إيدك.',
     'src.repo.t': 'الريبو',
     'src.repo.d': 'الكود كامل على GitHub، وكل نسخة ليها سورسها.',
     'src.lic.t': 'الرخصة MIT',
     'src.lic.d': 'تقرا، تعدّل، تبني، وتوزّع — بشرط تحتفظ بنص الرخصة.',
-    'src.zip.t': 'سورس النسخة 0.26',
+    'src.zip.t': 'سورس النسخة {v}',
     'src.zip.d': 'زِيب جاهز تنزّله وتفحصه أو تبني منه.',
     'src.tree.t': 'جوه الريبو',
     'src.tree.1': 'اللانشر — جافا 17 و Swing',
@@ -83,7 +86,7 @@ const I18N = {
     'hero.lede': 'A light Windows launcher that downloads and runs any Minecraft version, with a mod library from Modrinth, profiles and focus mode. Fully open source — the code is on GitHub for anyone to read.',
     'hero.download': 'Download for Windows',
     'hero.source': 'Source on GitHub',
-    'hero.note': 'The file is not code-signed, so Windows may warn you the first time. That is not a virus — full explanation below.',
+    'hero.note': 'The file is not code-signed, so Windows may warn you the first time. Below is how to check for yourself that the file you downloaded is the one that was published.',
     'hero.hint': 'Drag the block with your mouse or finger',
     'fact.win': 'Windows 10 / 11',
     'fact.free': 'Free',
@@ -114,21 +117,24 @@ const I18N = {
     's4': 'Fabric versions for every Minecraft release, download and play from the same place.',
     's5': 'And the same screen in English.',
     'warn.title': 'Why Windows warns',
-    'warn.lead': 'The file is not code-signed. A signing certificate costs money every year, and until one is bought, Windows SmartScreen and browsers warn about any new unsigned exe. The warning means "we don\'t know who built this", not "this contains a virus".',
+    'warn.lead': 'The file is not code-signed. A signing certificate costs money every year, and until one is bought, Windows SmartScreen and browsers warn about any new unsigned exe. The warning means "we don\'t know who built this" — it is not evidence that the file is safe, and not evidence that it is harmful.',
     'warn.rule': "Don't run a file you are not sure about — this one included. Check first:",
-    'warn.s1': 'Compare the hash: the SHA-256 for 0.26 is <code>3ae0f35289072037177144634c5fe03ee75b82b099d1f189db4d78467d6939ef</code>',
+    'warn.s1': 'Compare the hash: the SHA-256 for {v} is <code>{hash}</code>',
     'warn.s2': 'In PowerShell run: <code>Get-FileHash .\\ApexLauncher-Setup.exe -Algorithm SHA256</code>',
-    'warn.s3': "If the hash matches, the file is exactly the one built here. If it doesn't, don't run it.",
+    'warn.s3': "If the hash matches, the file you have is the same one published on GitHub. If it doesn't, don't run it.",
     'warn.s4': "You can also upload it to VirusTotal and read every engine's result yourself.",
     'warn.s5': 'Most of all: the code is open — read it line by line, or build the release yourself from source.',
-    'warn.limits': 'Honestly: the build is unsigned, so the warning stays until a certificate is used. The launcher was developed and rendered on Linux; the Windows installer, shortcuts and Java download are verified from the code and PE headers, and are exercised on Windows by the person running it.',
+    'warn.limits': 'What is established: the build is not code-signed, the hash proves the file you have is the same one published, and the full source is available to review. What is not established yet: real execution on Windows — the launcher was developed and run on Linux, the Windows installer, shortcuts and Java download are verified from the code and the PE headers, and running it on Windows still needs someone with Windows to try it.',
+    'manifest.fail': 'Version numbers are not available right now — the update file on GitHub could not be read. Open github.com/ahmohu123-ctrl/ApexLauncher/releases and read the official hash yourself before running anything.',
+    'manifest.ziplink': 'Releases page',
+    'preview.note': 'This is a preview copy. The official site is on GitHub Pages: <a href="https://ahmohu123-ctrl.github.io/ApexLauncher/" style="color:#d9ffcc">ahmohu123-ctrl.github.io/ApexLauncher</a>',
     'src.title': 'Open source',
     'src.sub': "You don't have to trust an exe — the code is in your hands.",
     'src.repo.t': 'The repository',
     'src.repo.d': 'The full code on GitHub, and every release ships its source.',
     'src.lic.t': 'MIT licence',
     'src.lic.d': 'Read, change, build and redistribute — keep the licence text.',
-    'src.zip.t': 'Source for 0.26',
+    'src.zip.t': 'Source for {v}',
     'src.zip.d': 'A zip you can download, inspect or build from.',
     'src.tree.t': 'Inside the repo',
     'src.tree.1': 'the launcher — Java 17 and Swing',
@@ -144,7 +150,65 @@ const I18N = {
   }
 };
 
-const HTML_KEYS = new Set(['warn.s1', 'warn.s2']);
+const HTML_KEYS = new Set(['warn.s1', 'warn.s2', 'preview.note']);
+
+/* ================= release manifest ================= */
+/* Version, hash and download link come from update.json on main at load time,
+   so the page can never show a hash that does not match releases/latest. */
+const REPO = 'https://github.com/ahmohu123-ctrl/ApexLauncher';
+const MANIFEST_URL = 'https://raw.githubusercontent.com/ahmohu123-ctrl/ApexLauncher/main/update.json';
+let MANIFEST = null;
+
+function fmt(str) {
+  if (str == null) return '';
+  const v = MANIFEST && MANIFEST.version ? MANIFEST.version : '…';
+  const h = MANIFEST && MANIFEST.sha256 ? MANIFEST.sha256 : '…';
+  return str.replace(/\{v\}/g, v).replace(/\{hash\}/g, h);
+}
+
+function applyManifest() {
+  const dict = I18N[document.documentElement.lang] || I18N.ar;
+  const have = !!(MANIFEST && MANIFEST.version && MANIFEST.sha256);
+  document.querySelectorAll('[data-manifest="ver"]').forEach((el) => {
+    el.textContent = have ? 'v' + MANIFEST.version : '—';
+  });
+  const dlUrl = have && MANIFEST.url ? MANIFEST.url : REPO + '/releases/latest';
+  ['downloadBtn', 'downloadBtn2'].forEach((id) => {
+    const a = document.getElementById(id);
+    if (a) a.href = dlUrl;
+  });
+  const zip = document.getElementById('srcZipLink');
+  if (zip) {
+    if (have) {
+      const v = MANIFEST.version;
+      zip.href = REPO + '/releases/download/v' + v + '/apex-launcher-src-' + v + '.zip';
+      zip.textContent = 'apex-launcher-src-' + v + '.zip';
+    } else {
+      zip.href = REPO + '/releases';
+      zip.textContent = dict['manifest.ziplink'];
+    }
+  }
+  const step = document.getElementById('warnStep1');
+  if (step) step.innerHTML = have ? fmt(dict['warn.s1']) : dict['manifest.fail'];
+  const warn = document.getElementById('verWarn');
+  if (warn) {
+    warn.hidden = have;
+    warn.textContent = have ? '' : dict['manifest.fail'];
+  }
+}
+
+async function loadManifest() {
+  try {
+    const res = await fetch(MANIFEST_URL, { cache: 'no-store' });
+    if (!res.ok) throw new Error('http ' + res.status);
+    const data = await res.json();
+    if (!data || !data.version || !data.sha256) throw new Error('bad manifest');
+    MANIFEST = data;
+  } catch (e) {
+    MANIFEST = null;
+  }
+  applyManifest();
+}
 const langBtn = document.getElementById('langBtn');
 
 function applyLang(lang) {
@@ -159,12 +223,13 @@ function applyLang(lang) {
     const key = el.getAttribute('data-i18n');
     const value = dict[key];
     if (value == null) return;
-    if (HTML_KEYS.has(key)) el.innerHTML = value;
-    else el.textContent = value;
+    if (HTML_KEYS.has(key)) el.innerHTML = fmt(value);
+    else el.textContent = fmt(value);
   });
   langBtn.textContent = lang === 'ar' ? 'EN' : 'عربي';
   langBtn.setAttribute('aria-label', lang === 'ar' ? 'Switch to English' : 'التبديل إلى العربية');
   try { localStorage.setItem('apex-lang', lang); } catch (e) { /* private mode */ }
+  applyManifest();
 }
 
 let current = 'ar';
@@ -173,6 +238,7 @@ try {
   if (saved === 'en' || saved === 'ar') current = saved;
 } catch (e) { /* ignore */ }
 applyLang(current);
+loadManifest();
 
 langBtn.addEventListener('click', () => {
   current = current === 'ar' ? 'en' : 'ar';
