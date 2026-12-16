@@ -1,6 +1,6 @@
 {
-  "version": "0.27",
-  "url": "https://github.com/ahmohu123-ctrl/ApexLauncher/releases/download/v0.27/ApexLauncher-Setup.exe",
-  "sha256": "a1fdc444f18dab3ae63c7dd9b62f1da2b007746ff7e6cf5ccc8e7694c98ec0bf",
-  "notes": "0.27: Installed state from real jar files, Enter runs the library search, multi-part downloads checked by SHA-1, Arabic stage line fixed."
+  "version": "0.28",
+  "url": "https://github.com/ahmohu123-ctrl/ApexLauncher/releases/download/v0.28/ApexLauncher-Setup.exe",
+  "sha256": "73154c6064b582c30ab55637d74918d138ebdcfc7b840500fc08c89978e75827",
+  "notes": "0.28: Installed state now matches the project slug against the real jar file name, download stage line in Arabic."
 }
