@@ -1,6 +1,6 @@
 {
-  "version": "0.25",
-  "url": "https://github.com/ahmohu123-ctrl/ApexLauncher/releases/download/v0.25/ApexLauncher-Setup.2.exe",
-  "sha256": "06a8090b2d9cec0307e7d375955bf829c6c81eb3bb7337ab94638382aaefb38b",
-  "notes": "Java runtime check (jvm.cfg + -version), real Game running state with Try again, in-app update, live download numbers, Arabic fixes, multi-size icon."
+  "version": "0.26",
+  "url": "https://github.com/ahmohu123-ctrl/ApexLauncher/releases/download/v0.26/ApexLauncher-Setup.exe",
+  "sha256": "3ae0f35289072037177144634c5fe03ee75b82b099d1f189db4d78467d6939ef",
+  "notes": "0.26: full version list with scrolling and Fabric/Forge rows, dark theme on every screen, language switch everywhere, library fixes."
 }
