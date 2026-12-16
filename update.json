@@ -1,6 +1,6 @@
 {
-  "version": "0.26",
-  "url": "https://github.com/ahmohu123-ctrl/ApexLauncher/releases/download/v0.26/ApexLauncher-Setup.exe",
-  "sha256": "3ae0f35289072037177144634c5fe03ee75b82b099d1f189db4d78467d6939ef",
-  "notes": "0.26: full version list with scrolling and Fabric/Forge rows, dark theme on every screen, language switch everywhere, library fixes."
+  "version": "0.27",
+  "url": "https://github.com/ahmohu123-ctrl/ApexLauncher/releases/download/v0.27/ApexLauncher-Setup.exe",
+  "sha256": "a1fdc444f18dab3ae63c7dd9b62f1da2b007746ff7e6cf5ccc8e7694c98ec0bf",
+  "notes": "0.27: Installed state from real jar files, Enter runs the library search, multi-part downloads checked by SHA-1, Arabic stage line fixed."
 }
