@@ -1,7 +1,7 @@
 {
-  "version": "0.31",
-  "url": "https://github.com/ahmohu123-ctrl/ApexLauncher/releases/download/v0.31/ApexLauncher-Setup.exe",
-  "sha256": "1278dfe27aacdfd5ddae3666e2a42167991ac1abbbe3bed2737aaed62016cfc7",
-  "size": 2134016,
-  "notes": "0.31: import mods from another launcher. The library has an Import mods button that finds the mods folders other clients left on the computer (Minecraft/TLauncher, Lunar, Badlion, Prism, MultiMC, CurseForge and any other mods folder), shows how many jars each one holds, and copies them in. Duplicates are skipped by file name or by hash, nothing in the other client is moved or changed, and a mod that looks wrong for the chosen version or loader gets a warning next to it."
+  "version": "0.34",
+  "url": "https://github.com/ahmohu123-ctrl/ApexLauncher/releases/download/v0.34/ApexLauncher-Setup.exe",
+  "sha256": "0d86906d8fed9e8145c75c070cc8e2c76808a1129535006ca992e274309fa006",
+  "size": 2150912,
+  "notes": "0.34: import a whole Minecraft version with its mods and worlds from any installation on the computer, a new button on the home page. Files dropped into a version folder by hand now show up in the launcher, with a refresh button. The offline username is remembered between launches."
 }
