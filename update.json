@@ -1,7 +1,7 @@
 {
-  "version": "0.29",
-  "url": "https://github.com/ahmohu123-ctrl/ApexLauncher/releases/download/v0.29/ApexLauncher-Setup.exe",
-  "sha256": "514a95db46b8d581d847473996cda6330e8436caa5693250150ee5b4d672c403",
-  "size": 2323456,
-  "notes": "0.29: the launcher now offers its own updates. A strip under the header says a new version is ready, the download runs inside the app with megabytes, speed and time left, the file is checked against its published sha256, and the installer replaces the program while keeping profiles, mods and settings."
+  "version": "0.30",
+  "url": "https://github.com/ahmohu123-ctrl/ApexLauncher/releases/download/v0.30/ApexLauncher-Setup.exe",
+  "sha256": "7676875e75ba854da016b0d3a085694582f709ed05663bdc606d803383a03f69",
+  "size": 2359808,
+  "notes": "0.30: settings screen with working controls (memory 1/2/4/6/8 GB, language, automatic update download, open game folder, check now), the footer update link now opens the in-app download window, and 1 GB is the default memory."
 }
