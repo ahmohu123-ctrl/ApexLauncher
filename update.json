@@ -1,6 +1,7 @@
 {
-  "version": "0.28",
-  "url": "https://github.com/ahmohu123-ctrl/ApexLauncher/releases/download/v0.28/ApexLauncher-Setup.exe",
-  "sha256": "73154c6064b582c30ab55637d74918d138ebdcfc7b840500fc08c89978e75827",
-  "notes": "0.28: Installed state now matches the project slug against the real jar file name, download stage line in Arabic."
+  "version": "0.29",
+  "url": "https://github.com/ahmohu123-ctrl/ApexLauncher/releases/download/v0.29/ApexLauncher-Setup.exe",
+  "sha256": "514a95db46b8d581d847473996cda6330e8436caa5693250150ee5b4d672c403",
+  "size": 2323456,
+  "notes": "0.29: the launcher now offers its own updates. A strip under the header says a new version is ready, the download runs inside the app with megabytes, speed and time left, the file is checked against its published sha256, and the installer replaces the program while keeping profiles, mods and settings."
 }
