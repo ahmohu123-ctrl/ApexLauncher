@@ -1,7 +1,7 @@
 {
-  "version": "0.34",
-  "url": "https://github.com/ahmohu123-ctrl/ApexLauncher/releases/download/v0.34/ApexLauncher-Setup.exe",
-  "sha256": "0d86906d8fed9e8145c75c070cc8e2c76808a1129535006ca992e274309fa006",
-  "size": 2150912,
-  "notes": "0.34: import a whole Minecraft version with its mods and worlds from any installation on the computer, a new button on the home page. Files dropped into a version folder by hand now show up in the launcher, with a refresh button. The offline username is remembered between launches."
+  "version": "0.36",
+  "url": "https://github.com/ahmohu123-ctrl/ApexLauncher/releases/download/v0.36/ApexLauncher-Setup-036.exe",
+  "sha256": "7c25515528cec5c10057633c19c41ebc0223eb7dca32475200654436d42639ed",
+  "size": 9506816,
+  "notes": "0.36: new look matched to the reference design - navy window, left rail with sections, home hero with official Minecraft art, big Play button with the version and loader, profiles nested under their version, working version/loader/memory selectors. Also: the Microsoft sign-in session is kept between launches, and the interface is fully translated in Arabic and English."
 }
