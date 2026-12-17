@@ -1,11 +1,7 @@
 {
   "version": "1.0.2",
-  "url": "https://raw.githack.com/ahmohu123-ctrl/ApexLauncher/dl/ApexLauncher-Setup.exe",
-  "urls": [
-    "https://raw.githack.com/ahmohu123-ctrl/ApexLauncher/dl/ApexLauncher-Setup.exe",
-    "https://github.com/ahmohu123-ctrl/ApexLauncher/releases/download/v1.0.2/ApexLauncher-Setup-102.exe"
-  ],
+  "url": "https://github.com/ahmohu123-ctrl/ApexLauncher/releases/download/v1.0.2/ApexLauncher-Setup-102.exe",
   "sha256": "6875a1f710f5afed7daffe0c8727085efa77f905926585af2683af42d7112d8f",
   "size": 9538048,
-  "notes": "1.0.2: the updater downloads again. The update window shows every phase from the first second, follows redirects by hand, keeps a partial download and asks for the rest, retries three times, says so when the server sends nothing, and offers Try again and Open the download page when it fails. The installer is served from a CDN mirror first, with the GitHub release as the fallback."
+  "notes": "1.0.2: the updater downloads again. The update window shows every phase from the first second, follows redirects by hand, keeps a partial download and asks for the rest, retries three times, says so when the server sends nothing, and offers Try again and Open the download page when it fails."
 }
