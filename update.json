@@ -1,7 +1,7 @@
 {
-  "version": "0.36",
-  "url": "https://github.com/ahmohu123-ctrl/ApexLauncher/releases/download/v0.36/ApexLauncher-Setup-036.exe",
-  "sha256": "7c25515528cec5c10057633c19c41ebc0223eb7dca32475200654436d42639ed",
-  "size": 9506816,
-  "notes": "0.36: new look matched to the reference design - navy window, left rail with sections, home hero with official Minecraft art, big Play button with the version and loader, profiles nested under their version, working version/loader/memory selectors. Also: the Microsoft sign-in session is kept between launches, and the interface is fully translated in Arabic and English."
+  "version": "1.0.0",
+  "url": "https://github.com/ahmohu123-ctrl/ApexLauncher/releases/download/v1.0.0/ApexLauncher-Setup-100.exe",
+  "sha256": "9caf05c9559efd4768e1b1f86ceec38be7cffc3d13d89a8aa72bba0d4001c301",
+  "size": 9531392,
+  "notes": "1.0.0: first-run flow that installs the performance pack in one step, About screen, updater fix with a check-now button, real error and progress states for download and launch, keyboard focus rings and tab order, window size and position remembered, smaller play button, cards sized to the space, fully translated in English and Arabic."
 }
