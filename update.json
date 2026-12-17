@@ -1,7 +1,7 @@
 {
-  "version": "1.0.4",
-  "url": "https://github.com/ahmohu123-ctrl/ApexLauncher/releases/download/v1.0.4/ApexLauncher-Setup-104.exe",
-  "sha256": "6d5a35de2577d05191c7bd1cf5321a38a736cd6b22d0927ccbda3fe26711c0b5",
-  "size": 9605120,
-  "notes": "1.0.4: the installer makes the shortcut through Windows' own shell object instead of PowerShell, verifies it by reading it back, and no longer calls a missing shortcut a failed install; its progress bar is a real bar. Launcher: picking a version no longer empties the version list, versions sort numerically newest first, the Play subtitle follows the loader you picked, memory goes to 16 GB with values above the installed RAM shown but not selectable, mod icons keep their aspect ratio, and the stray diagnostic line with the empty boxes is gone."
+  "version": "1.0.5",
+  "url": "https://github.com/ahmohu123-ctrl/ApexLauncher/releases/download/v1.0.5/ApexLauncher-Setup-105.exe",
+  "sha256": "4203a1280db87c3587caae09adf1fd32fbbbe8bbe10164e72441019aaaf75cfa",
+  "size": 9608192,
+  "notes": "1.0.5: setup now notices an existing install, names the version already there and offers Open Apex Launcher beside Install this version; the finish screen stays open with Open, which runs the app rather than the folder, and a missing shortcut no longer ends with no way in. Detection reads the install itself (complete jar, a Java that can run it, a version file), not a registry key. Launcher: a modpack install gets its own profile named after the pack, the memory list reads total installed RAM from Windows with a gigabyte of slack so an 8 GB laptop can still pick 8 GB and never dims the whole list, the memory list is capped to the screen and scrolls, and dropdown rows mixing Arabic with Latin no longer draw empty boxes."
 }
