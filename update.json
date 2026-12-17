@@ -1,7 +1,7 @@
 {
-  "version": "1.0.0",
-  "url": "https://github.com/ahmohu123-ctrl/ApexLauncher/releases/download/v1.0.0/ApexLauncher-Setup-100.exe",
-  "sha256": "9caf05c9559efd4768e1b1f86ceec38be7cffc3d13d89a8aa72bba0d4001c301",
-  "size": 9531392,
-  "notes": "1.0.0: first-run flow that installs the performance pack in one step, About screen, updater fix with a check-now button, real error and progress states for download and launch, keyboard focus rings and tab order, window size and position remembered, smaller play button, cards sized to the space, fully translated in English and Arabic."
+  "version": "1.0.1",
+  "url": "https://github.com/ahmohu123-ctrl/ApexLauncher/releases/download/v1.0.1/ApexLauncher-Setup-101.exe",
+  "sha256": "e13bb667501e17161955ec4f1a23cb913c55c9ef88a2948497d278a6b926813d",
+  "size": 9531904,
+  "notes": "1.0.1: Arabic text fixes. The download-failure dialog reads correctly now, the reason sits on its own line, and the close button says the right word. Full proofread of the Arabic strings, and Latin runs inside Arabic text are isolated so they stop flipping the sentence around."
 }
