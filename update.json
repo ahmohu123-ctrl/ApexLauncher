@@ -1,7 +1,7 @@
 {
-  "version": "1.0.7",
-  "url": "https://github.com/ahmohu123-ctrl/ApexLauncher/releases/download/v1.0.7/ApexLauncher-Setup-107.exe",
-  "sha256": "4b82a7e2ac39aac97f3d690671850a86c68f39849d8ff769000fa6b9471770f3",
-  "size": 9608704,
-  "notes": "1.0.7: the whole window is light now, built to read like TLauncher: a saturated blue top bar with the app name, profile picker, search and sort; a row of section tabs; a white sidebar whose selected row is pale blue; white cards with dark text; green install and download buttons; and a green bottom bar with a yellow Play button. Dark plates behind the version details and the profiles list were removed, and page titles plus secondary text were darkened so they read on white. Version picker, profiles grouping, the memory list and the Play subtitle all still read correctly in Arabic at 1366x768."
+  "version": "2.1.0",
+  "url": "https://github.com/ahmohu123-ctrl/ApexLauncher/releases/download/v2.1.0/ApexLauncher-Setup-210.exe",
+  "sha256": "1411547522839bea3a9ea878707b288dae4d70fae034f25bdc2264f3e241b5e1",
+  "size": 9724416,
+  "notes": "2.1.0: دعم Fabric من نفس زر التشغيل، وتسجيل دخول مايكروسوفت حقيقي مع حفظ الجلسة وظهور الاسم والسكن، والليشر بيختفي لما نافذة اللعبة تظهر ويرجع لما تقفل، وزر التحميل في المكتبة بينزّل المود في مجلد mods. وخانة الحساب بتتحول بين أوفلاين وأونلاين لوحدها."
 }
