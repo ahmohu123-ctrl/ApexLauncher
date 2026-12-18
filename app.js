@@ -47,7 +47,7 @@ const I18N = {
     'warn.lead': 'الملف مش موقّع رقميًا (code signing). شهادة التوقيع بتتكلّف فلوس كل سنة، ولحد ما تتصرف، Windows SmartScreen والمتصفح بيحذّروا من أي exe جديد مش موقّع. التحذير معناه «إحنا مش عارفين مين عمل الملف» — وهو مش دليل إن الملف سليم، ولا دليل إنه خطر.',
     'warn.rule': 'متشغّلش أي ملف إنت مش متأكد منه — ولا ده. اتأكد الأول:',
     'warn.s1': 'قارن البصمة: SHA-256 للنسخة {v} هو <code>{hash}</code>',
-    'warn.s2': 'في PowerShell اكتب: <code>Get-FileHash .\\ApexLauncher-Setup.exe -Algorithm SHA256</code>',
+    'warn.s2': 'في PowerShell اكتب: <code>Get-FileHash .\\{file} -Algorithm SHA256</code>',
     'warn.s3': 'لو البصمة مطابقة، يبقى الملف اللي معاك هو نفسه اللي اتنشر على GitHub. لو مش مطابقة، متشغّلوش.',
     'warn.s4': 'تقدر كمان ترفعه على VirusTotal وتشوف نتيجة كل محركات الحماية بنفسك.',
     'warn.s5': 'الرخصة MIT، ومفيش كود منشور على GitHub لحد دلوقتي — فالتأكد بيبقى بالهاش وبرفع الملف على VirusTotal.',
@@ -119,7 +119,7 @@ const I18N = {
     'warn.lead': 'The file is not code-signed. A signing certificate costs money every year, and until one is bought, Windows SmartScreen and browsers warn about any new unsigned exe. The warning means "we don\'t know who built this" — it is not evidence that the file is safe, and not evidence that it is harmful.',
     'warn.rule': "Don't run a file you are not sure about — this one included. Check first:",
     'warn.s1': 'Compare the hash: the SHA-256 for {v} is <code>{hash}</code>',
-    'warn.s2': 'In PowerShell run: <code>Get-FileHash .\\ApexLauncher-Setup.exe -Algorithm SHA256</code>',
+    'warn.s2': 'In PowerShell run: <code>Get-FileHash .\\{file} -Algorithm SHA256</code>',
     'warn.s3': "If the hash matches, the file you have is the same one published on GitHub. If it doesn't, don't run it.",
     'warn.s4': "You can also upload it to VirusTotal and read every engine's result yourself.",
     'warn.s5': 'The project is MIT licensed, and the code is not published on GitHub yet — so checking means the hash, and uploading the file to VirusTotal yourself.',
@@ -157,11 +157,22 @@ const REPO = 'https://github.com/ahmohu123-ctrl/ApexLauncher';
 const MANIFEST_URL = 'https://raw.githubusercontent.com/ahmohu123-ctrl/ApexLauncher/main/update.json';
 let MANIFEST = null;
 
+function manifestFileName() {
+  if (!MANIFEST || !MANIFEST.url) return '';
+  try {
+    const parts = new URL(MANIFEST.url).pathname.split('/');
+    return decodeURIComponent(parts[parts.length - 1] || '');
+  } catch (e) {
+    return '';
+  }
+}
+
 function fmt(str) {
   if (str == null) return '';
   const v = MANIFEST && MANIFEST.version ? MANIFEST.version : '…';
   const h = MANIFEST && MANIFEST.sha256 ? MANIFEST.sha256 : '…';
-  return str.replace(/\{v\}/g, v).replace(/\{hash\}/g, h);
+  const f = manifestFileName() || '…';
+  return str.replace(/\{v\}/g, v).replace(/\{hash\}/g, h).replace(/\{file\}/g, f);
 }
 
 function applyManifest() {
@@ -177,6 +188,22 @@ function applyManifest() {
   });
   const step = document.getElementById('warnStep1');
   if (step) step.innerHTML = have ? fmt(dict['warn.s1']) : dict['manifest.fail'];
+  /* the PowerShell line names the real release asset, so it comes from the manifest
+     URL rather than being typed in; with no manifest there is no honest command to show */
+  const step2 = document.getElementById('warnStep2');
+  if (step2) {
+    step2.hidden = !have || !manifestFileName();
+    if (have && manifestFileName()) step2.innerHTML = fmt(dict['warn.s2']);
+  }
+  const ld = document.getElementById('ldjson');
+  if (ld && have) {
+    try {
+      const data = JSON.parse(ld.textContent);
+      data.softwareVersion = MANIFEST.version;
+      if (MANIFEST.url) data.downloadUrl = MANIFEST.url;
+      ld.textContent = JSON.stringify(data, null, 2);
+    } catch (e) { /* leave the static copy alone */ }
+  }
   const warn = document.getElementById('verWarn');
   if (warn) {
     warn.hidden = have;
