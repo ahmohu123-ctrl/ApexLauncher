@@ -1,7 +1,7 @@
 {
-  "version": "2.2.2",
-  "url": "https://github.com/ahmohu123-ctrl/ApexLauncher/releases/download/v2.2.2/ApexLauncher-Setup-222.exe",
-  "sha256": "d27ae7aacf094f2ba1ce6c7b49d8c98a391195fc1a0f3654ecd511cb46d6a705",
-  "size": 2349056,
-  "notes": "2.2.2: العناوين بقت بتترسم بخط بيغطي العربي والإنجليزي مع بعض فمفيش مربعات فاضية في أي وضع، ورسالة الخطأ في شاشة اللعب بقت بتتبع لغة الواجهة، وتنظيف في ملف التحديث وصفحة الموقع."
+  "version": "2.2.3",
+  "url": "https://github.com/ahmohu123-ctrl/ApexLauncher/releases/download/v2.2.3/ApexLauncher-Setup-223.exe",
+  "sha256": "c7d1e8223d89bfba2f44eed44f3c6d22ae49391c2777108e59b8477e31ea62af",
+  "size": 2351104,
+  "notes": "2.2.3: شريط أدوات المودات مبقاش بيركب على بعض في الإنجليزي، وكارت تحديثات الأمان في الرئيسية نصّه بقى جوه الكارت، وسطر العوالم في الإعدادات بقى مكتوب عليه فتح."
 }
