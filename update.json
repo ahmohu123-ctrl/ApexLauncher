@@ -1,7 +1,7 @@
 {
-  "version": "2.2.1",
-  "url": "https://github.com/ahmohu123-ctrl/ApexLauncher/releases/download/v2.2.1/ApexLauncher-Setup-221.exe",
-  "sha256": "b125c032044f4d1b341d61c9c801b2ca8f462c57870ce22705c5fa48e3718e6f",
+  "version": "2.2.2",
+  "url": "https://github.com/ahmohu123-ctrl/ApexLauncher/releases/download/v2.2.2/ApexLauncher-Setup-222.exe",
+  "sha256": "d27ae7aacf094f2ba1ce6c7b49d8c98a391195fc1a0f3654ecd511cb46d6a705",
   "size": 2349056,
-  "notes": "2.2.1: عدّاد FPS ومفاتيح اللعب (WASD و LMB RMB) بقوا بيظهروا فوق اللعبة من غير F3 — بيشتغل على فابريك مع نسخ 1.20.2 وما بعدها وبيتقفل من الإعدادات، والمؤشر الأخضر في القائمة الجانبية بقى بيتحرك مع الشاشة المفتوحة بدل ما يفضل على الرئيسية."
+  "notes": "2.2.2: العناوين بقت بتترسم بخط بيغطي العربي والإنجليزي مع بعض فمفيش مربعات فاضية في أي وضع، ورسالة الخطأ في شاشة اللعب بقت بتتبع لغة الواجهة، وتنظيف في ملف التحديث وصفحة الموقع."
 }
