@@ -1,6 +1,7 @@
 {
-  "version": "0.26",
-  "url": "https://github.com/ahmohu123-ctrl/ApexLauncher/releases/download/v0.26/ApexLauncher-Setup.exe",
-  "sha256": "3ae0f35289072037177144634c5fe03ee75b82b099d1f189db4d78467d6939ef",
-  "notes": "0.26: full version list with scrolling and Fabric/Forge rows, dark theme on every screen, language switch everywhere, library fixes."
+  "version": "2.2.1",
+  "url": "https://github.com/ahmohu123-ctrl/ApexLauncher/releases/download/v2.2.1/ApexLauncher-Setup-221.exe",
+  "sha256": "b125c032044f4d1b341d61c9c801b2ca8f462c57870ce22705c5fa48e3718e6f",
+  "size": 2349056,
+  "notes": "2.2.1: عدّاد FPS ومفاتيح اللعب (WASD و LMB RMB) بقوا بيظهروا فوق اللعبة من غير F3 — بيشتغل على فابريك مع نسخ 1.20.2 وما بعدها وبيتقفل من الإعدادات، والمؤشر الأخضر في القائمة الجانبية بقى بيتحرك مع الشاشة المفتوحة بدل ما يفضل على الرئيسية."
 }
